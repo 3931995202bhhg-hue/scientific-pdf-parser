@@ -62,6 +62,6 @@ evaluation and not answers to the fixed cases.
 
 ## GitHub
 
-No public repository was created for this submission (no credentials were
-available in the authoring environment), so `GITHUB_URL.txt` says so instead of
-pointing at an unreachable URL. The full skill tree is in this bundle.
+Public repository: <https://github.com/3931995202bhhg-hue/scientific-pdf-parser>.
+The skill entry point is `SKILL.md` at the repository root; `scripts/`, `docs/`
+and `examples/` sit next to it.
