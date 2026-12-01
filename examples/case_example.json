@@ -1,0 +1,15 @@
+{
+  "_comment": "Minimal example case for a self-check run. Generate paper.pdf with examples/make_sample_pdf.py first.",
+  "case_id": "example-2col",
+  "pdf": "paper.pdf",
+  "task": "List the section titles, reproduce Table 1 and quote the first sentence of the abstract. Cite page and block id for every item.",
+  "output_contract": [
+    "title",
+    "authors",
+    "abstract",
+    "sections",
+    "tables",
+    "references",
+    "page_count"
+  ]
+}
