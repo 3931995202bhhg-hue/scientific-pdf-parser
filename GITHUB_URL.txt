@@ -1,8 +1,2 @@
-No public GitHub repository was created for this submission: the authoring
-environment had no GitHub credentials or CLI available. The complete skill tree
-(SKILL.md, scripts/, docs/, examples/) is included in this bundle, so the work
-can be reviewed and re-run without a repository. If a link is required for the
-bonus item, this submission does not claim it.
-
-# Optional second line (relative path of the submission entry point in a repo):
-# submission/SKILL.md
+https://github.com/3931995202bhhg-hue/scientific-pdf-parser
+SKILL.md
