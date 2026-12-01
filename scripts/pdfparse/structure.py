@@ -251,7 +251,8 @@ def find_references(rows: list[Row]) -> tuple[list[dict], int, int]:
         return [], -1, -1
     entries: list[dict] = []
     buf: list[Row] = []
-    num_re = re.compile(r"^\s*(?:\[(\d{1,3})\]|(\d{1,3})\.)\s+")
+    # Reference markers come in many shapes: [1], [ADG+16], 12., 12)
+    num_re = re.compile(r"^\s*(?:\[[A-Za-z0-9+.\-]{1,16}\]|\d{1,3}[.)])\s+")
     sec_rows = []
     stop = len(rows)
     for i in range(start + 1, len(rows)):
